@@ -1,0 +1,10 @@
+{
+  "threshold_rms": "0.00247",
+  "threshold_factor": "4.5",
+  "chunk_duration": "0.5",
+  "frame_ms": "20",
+  "debounce_ms": "2200",
+  "samplerate": "16000",
+  "profile": "outdoor",
+  "_updated": "2026-05-28 03:30:35"
+}
